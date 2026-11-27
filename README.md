@@ -1,4 +1,4 @@
-# When Sensors Return: Diagnosing Localization Limits in RGB–Thermal Tracking
+# When Sensors Return: Diagnosing Localization Limits in RGB–Thermal Tracking - CVIS2026 UWaterloo
 
 **[Mahdi Falaki](https://github.com/MahdiFalaki)**
 
