@@ -12,23 +12,21 @@ This study diagnoses localization failures after a temporary RGB or thermal sens
 - Among 23,944 native-failed outage-frame observations, 20,430 had no adequate decoded candidate: **85.3% of frames**, versus **73.3% when each of the 75 contributing videos is weighted equally**. Frames and repeated tracker runs are not independent videos.
 - Among 114 eligible primary failure events, 85 first recovered and 37 of those later relapsed; 29 were right-censored. Uninterrupted controls also failed, limiting attribution to the outage.
 
+### Example: recovery followed by failure
+
+<p align="center">
+  <img src="figures/figure2c-recovery.png" alt="SEATrack matched control and RGB-blackout recovery timeline" width="470">
+</p>
+
+*Figure 2(c) from the paper.* The RGB-blackout run confirms recovery at R+5, but both runs later confirm failure at R+24. The shaded region marks the interruption; the state strips also account for center error. A later failure alone does not establish an outage effect.
+
 ## Experimental design
 
 Each video/tracker pair has three separately initialized trajectories with identical frame-zero ground truth. The same uninterrupted trajectory is reused as the matched control for both outage comparisons.
 
-```mermaid
-flowchart LR
-    A[Same video and frame-zero GT] --> C[Uninterrupted CLEAN]
-    A --> R[20-frame RGB blackout]
-    A --> T[20-frame thermal blackout]
-    C --> M[Matched restored-frame comparisons]
-    R --> RR[RGB restored; native tracking continues]
-    T --> TR[Thermal restored; native tracking continues]
-    RR --> M
-    TR --> M
-    RR --> D[Offline decoded-candidate diagnostics]
-    TR --> D
-```
+![Figure 1: Matched sensor interruption and native versus offline diagnostic analysis](figures/figure1-protocol.png)
+
+*Figure 1 from the paper. Each condition runs separately from frame-zero initialization. Native predictions determine subsequent search crops; the all-cell audit is offline.*
 
 The blackout starts at `floor(N/3)` for a sequence of N frames. Both sensors return without a tracker reset, and the next 100 frames are evaluated. Offline ground-truth-assisted selection never feeds back into tracking. See [protocol](docs/PROTOCOL.md) for localization thresholds, case definitions and recovery eligibility.
 
@@ -43,7 +41,7 @@ python -m unittest discover -s tests -v
 python src/reproduce.py --help
 ```
 
-The optional NumPy intervention test is skipped if NumPy is not installed. This code-only release includes no result summaries. The Table 1 aggregation command accepts separately obtained compatible summaries via `--data-dir`; it cannot reproduce the table without them. See [reproducibility](docs/REPRODUCIBILITY.md).
+The optional NumPy intervention test is skipped if NumPy is not installed. This release includes the diagnostic code and two manuscript figures, but no result-summary files. The Table 1 aggregation command accepts separately obtained compatible summaries via `--data-dir`; it cannot reproduce the table without them. See [reproducibility](docs/REPRODUCIBILITY.md).
 
 ## Dataset and trackers
 
@@ -55,6 +53,7 @@ The scalar decoder and diagnostic helpers were checked against 12 original recor
 
 ```text
 src/       scalar decoder, protocol, blackout helper and summary aggregation
+figures/   original paper methodology diagram and recovery timeline
 tests/     synthetic tests and optional external-summary comparison
 tools/     optional local-record and release verification
 docs/      protocol, provenance, tracker identities and scope
@@ -64,4 +63,4 @@ docs/      protocol, provenance, tracker identities and scope
 
 Mahdi Falaki, *When Sensors Return: Diagnosing Localization Limits in RGB–Thermal Tracking*, accepted at CVIS 2026. Final publication URL, DOI and proceedings details are not yet confirmed; see [citation status](docs/CITATION_STATUS.md) and [CITATION.cff](CITATION.cff).
 
-Independently authored code is released under the [MIT License](LICENSE). The decoder adapts MIT-licensed upstream code; see [source attribution and notices](NOTICE.md). Tracker repositories, datasets, checkpoints and dependencies are separate and remain subject to their own terms.
+Independently authored code is released under the [MIT License](LICENSE). The decoder adapts MIT-licensed upstream code; see [source attribution and notices](NOTICE.md). Tracker repositories, datasets, checkpoints and dependencies are separate and remain subject to their own terms. The paper figures are included with the author’s authorization; the software license does not extend to the figures. See [figure attribution](NOTICE.md#paper-figures).

@@ -1,5 +1,5 @@
 {
-  "status": "CODE_ONLY",
+  "status": "CODE_WITH_AUTHORIZED_PAPER_FIGURES",
   "files": [
     {
       "path": ".gitignore",
@@ -18,13 +18,13 @@
     },
     {
       "path": "NOTICE.md",
-      "bytes": 2258,
-      "sha256": "f7ec0ab85482943d385d6d1d1b647164f768934e32600637c226408b19ad6e18"
+      "bytes": 2726,
+      "sha256": "e16e724ad6f03a5de5c0b8122d7155a93f62ed9a806db4a4c7f95a5d38ae74e0"
     },
     {
       "path": "README.md",
-      "bytes": 4825,
-      "sha256": "85b34834771ca50a9747f9163f549587747af5d1e5e5fbbe5364d950898224ea"
+      "bytes": 5469,
+      "sha256": "d976610e06f97bf789ee08b77d95b20537125ede834b80ab7fa09df53d384492"
     },
     {
       "path": "docs/CAPABILITIES.md",
@@ -43,13 +43,23 @@
     },
     {
       "path": "docs/REPRODUCIBILITY.md",
-      "bytes": 1510,
-      "sha256": "004f8d8e69b5d2d51a45c3760d18a3a1073d9b71dcf75ea8ae218bde2b61b7c9"
+      "bytes": 1500,
+      "sha256": "232b733d4782c50844c903ee3dc4df6ae0bd9fdc861c3c4c46332d8b7dd14a41"
     },
     {
       "path": "docs/TRACKERS.md",
-      "bytes": 2149,
-      "sha256": "92362e5a367777a3b1dfb43bc241e25d95e8de32296fd400664e846c91646d32"
+      "bytes": 2139,
+      "sha256": "aec83e5c5fa9695b79882e723b5bbad453e3f8f93e9244105f5408b60e43dbf0"
+    },
+    {
+      "path": "figures/figure1-protocol.png",
+      "bytes": 109139,
+      "sha256": "3c3e21b8133a25e88805e3f653f0abf6c44151eb07bd62f27275461908991904"
+    },
+    {
+      "path": "figures/figure2c-recovery.png",
+      "bytes": 74006,
+      "sha256": "42482c16064fdcbab18591a26f75c40202a85d64128fc78ce840cdf435e526f4"
     },
     {
       "path": "requirements.txt",
@@ -113,13 +123,13 @@
     },
     {
       "path": "tools/audit_release.py",
-      "bytes": 1645,
-      "sha256": "2f2e47d29edff1b0cef24502367673b9de9d89a805d5e32a5d52fd62419194ea"
+      "bytes": 2163,
+      "sha256": "b7662d6c485c800148827cdb02643aadd00981324e23a8a9fd307433bc1c2399"
     },
     {
       "path": "tools/make_release_manifest.py",
-      "bytes": 735,
-      "sha256": "80926dbb3d6a7ef199947b2c1509605bdbbba56edf9b8a3fc1e6ef1877b2ebf8"
+      "bytes": 760,
+      "sha256": "84c910cd1e414e08aa4f57a7ac622c9f9777fa9a7b888b044f7e3aa0f34ca054"
     },
     {
       "path": "tools/verify_saved_records.py",

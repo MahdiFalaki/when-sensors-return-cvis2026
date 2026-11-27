@@ -11,3 +11,7 @@ The scalar implementation replaces tensor argmax and gather with a caller-select
 Related MIT-licensed implementations examined for the study include SEATrack [`head.py`](https://github.com/AutoLab-SAI-SJTU/SEATrack/blob/33905559007284c50f9e8ea268defc45afa0d0b7/lib/models/layers/head.py) and XTrack [`head.py`](https://github.com/supertyd/XTrack/blob/8a606f00c5e98b5393254f6ee1891447b662407f/lib/models/layers/head.py), each at the frozen commit. Their full notices are included as [SEATrack-MIT.txt](third_party_licenses/SEATrack-MIT.txt) and [XTrack-MIT.txt](third_party_licenses/XTrack-MIT.txt). The root [LICENSE](LICENSE) applies to independently authored project code; these notices also apply to any included material derived from their respective projects.
 
 No tracker source trees, dataset images or annotations, checkpoints, third-party packages, or derived experimental records are distributed here. Dataset and tracker names and links do not grant rights to their separately obtained code, assets or dependencies. Consult each provider's terms.
+
+## Paper figures
+
+The two illustrations under `figures/` reproduce Figure 1 and Figure 2(c) from the author’s V5.9 CVIS 2026 manuscript. They are raster crops of the original figure artwork, not newly generated experimental results. Copyright 2026 Mahdi Falaki; included with the author’s authorization. The root MIT software license does not extend to these figure images. No LasHeR frame imagery, annotations, or underlying per-frame result files are included.
