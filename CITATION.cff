@@ -1,0 +1,6 @@
+cff-version: 1.2.0
+message: "Please cite this research when using this repository."
+title: "When Sensors Return: Diagnosing Localization Limits in RGB–Thermal Tracking"
+authors:
+  - family-names: Falaki
+    given-names: Mahdi

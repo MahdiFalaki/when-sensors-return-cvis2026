@@ -1,0 +1,2 @@
+# The supported summary reproduction uses only Python 3.11 standard library.
+# Optional: NumPy is needed for src/interventions.py; it is not needed for summaries.
